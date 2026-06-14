@@ -1,0 +1,130 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counseling Management System</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<header>
+    <h1>Counseling Management and Session Booking</h1>
+    <a href="{% url 'home' %}">
+        
+            <img src="{% static 'book/1.png' %}" 
+                 alt="Profile Image"
+                 class="profile-img">
+        
+         <h6 style="color:white;
+        text-align:center;">NIRANJANA VK</h6>
+    
+    
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+        <a href="/add_counselor/">Add Counselor</a>
+        <a href="/views/">View Counselors</a>
+        <a href="/dashboard/">Dashboard</a>
+        <a href="/sessions/">Sessions</a>
+        <a href="/feedback/">Feedback</a>
+       
+        
+    </nav>
+    
+</header>
+<style>
+    .profile-img{
+        width:50px;
+        height:50px;
+        border-radius:50%;
+        object-fit:cover;
+        margin-right:10px;
+        align-items:right;
+    }
+
+     .btn{
+            display:block;
+            width:100%;
+            background:#047857;
+            color:white;
+            padding:12px;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+            margin-top:20px;
+        }
+
+        .btn:hover{
+            background:#04500d;
+        }
+  
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fa;
+}
+
+header{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    margin-top:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    padding:20px;
+    background:white;
+    margin-top:20px;
+    border-radius:8px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    color:#1f4e79;
+}
+
+footer{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+</style>
+
+
+<div class="container">
+    {% block content %}
+    {% endblock %}
+</div>
+
+<footer>
+    <p>© 2026 Counseling Management System</p>
+</footer>
+
+</body>
+</html>
